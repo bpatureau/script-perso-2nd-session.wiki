@@ -10,3 +10,5 @@ Ici, une autre philosophie a été appliquée : envoyer l'ensemble du code et de
 
 ## Rédaction
 Tout d'abord, cette page de wiki a été entièrement rédigée par un humain sans la moindre intervention de l'IA. Hormis le fait d'éviter l'ironie d'avoir un IA qui écrit sur l'utilisation de l'IA, c'est aussi que j'ai régulièrement changé de modèle d'IA lors de ce projet (pour tester les différences dans les réponses et aussi parfois parce que les versions gratuites ne sont pas infinies) ce qui veut dire que chaque IA n'a en mémoire qu'un fraction de l'utilisation globale de l'IA dans le projet. J'ai donc considéré que cela ferait plus de travail de rassembler les différentes réponses plutôt que de faire tout moi-même.
+
+Pour le rapport en lui-même, j'ai voulu tester le fait que théoriquement c'est pour cela que les IA générative de texte sont faites et j'ai donc simplement donné mon code à chatGPT et je lui ai dis de faire le rapport. Le résultat était bon mais il a bien sur fallu repasser dessus pour avoir un résultat correcte.  
